@@ -1,1 +1,1 @@
-Welcome to the Tugas-ASJ-Test-VPS wiki!
+Selamat datang di halaman wiki "Tugas ASJ Test VPS"!
